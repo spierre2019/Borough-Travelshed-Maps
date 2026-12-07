@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Access to Land Area by Borough</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="map-wrap">
+  <div id="map"></div>
+  <div class="map-loading" id="mapLoading">Loading data&hellip;</div>
+
+  <aside class="floating-panel">
+    <h1>Access to Land Area by Borough</h1>
+
+    <div id="legend">
+      <!-- populated by js/app.js -->
+    </div>
+  </aside>
+</main>
+
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.js"></script>
+<script src="../mapbox/config.js"></script>
+<script src="js/app.js"></script>
+<img id="dcp-logo" src="images/nyc-planning-logo.png" alt="NYC Department of City Planning">
+</body>
+</html>
