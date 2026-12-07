@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Access to Jobs Fare Scenario by Borough</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.css" rel="stylesheet">
+<link href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-compare/v0.4.0/mapbox-gl-compare.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="comparison-container" class="map-wrap">
+  <div id="before" class="map"></div>
+  <div id="after" class="map"></div>
+</div>
+
+<div class="map-loading" id="mapLoading">Loading data&hellip;</div>
+
+<!-- per-side labels -->
+<div class="side-label side-label-left">Access to Jobs - No Fare Limit</div>
+<div class="side-label side-label-right">Access to Jobs - $3 Fare Limit</div>
+
+<!-- legend -->
+<div class="legend-panel" id="legend">
+  <!-- populated by js/app.js -->
+</div>
+
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.js"></script>
+<script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-compare/v0.4.0/mapbox-gl-compare.js"></script>
+<script src="../mapbox/config.js"></script>
+<script src="js/app.js"></script>
+<img id="dcp-logo" src="images/nyc-planning-logo.png" alt="NYC Department of City Planning">
+</body>
+</html>
